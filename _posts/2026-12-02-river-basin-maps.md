@@ -12,7 +12,7 @@ related_posts: false
 <style>
   .tri-box { position: relative; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 6px; background: #000; }
   .tri-box img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .tri-box span { position: absolute; left: 0.5rem; top: 0.3rem; color: #fff; font-weight: 700; font-size: 1.2rem; text-shadow: 0 0 4px #000; }
+  .tri-box span { position: absolute; left: 0.4rem; top: 0.4rem; padding: 0 0.45rem; border-radius: 4px; background: rgba(0, 0, 0, 0.6); color: #fff; font-weight: 700; font-size: 1.1rem; line-height: 1.6; }
 </style>
 
 <figure>
