@@ -12,7 +12,6 @@
     },
     "profiles": []
   },
-
   "work": [
     {
       "name": "University of Lausanne",
@@ -21,10 +20,12 @@
       "startDate": "2024-01",
       "summary": "Postdoctoral research in experimental evolutionary biology. I investigate the effect of poor food conditions on the evolution of intake rate, matabolic rate, and amino acid metabolism",
       "location": "Lausanne, Switzerland",
-      "keywords": ["Experimental evolution", "Evolutionary biology"]
+      "keywords": [
+        "Experimental evolution",
+        "Evolutionary biology"
+      ]
     }
   ],
-
   "education": [
     {
       "institution": "Sorbonne University",
@@ -69,6 +70,95 @@
       "endDate": "2016"
     }
   ],
+  "teaching": [
+    {
+      "position": "Population Biology and Conservation",
+      "name": "University of Lausanne",
+      "role": "Teaching assistant",
+      "startDate": "2026-09",
+      "endDate": "2026-12",
+      "location": "Lausanne, Switzerland",
+      "highlights": [
+        "Feedback and grading of student research proposals and oral presentations"
+      ]
+    },
+    {
+      "position": "Experimental Design",
+      "name": "University of Lausanne",
+      "role": "Teacher (3rd year Bachelor)",
+      "startDate": "2026-09",
+      "endDate": "2026-12",
+      "location": "Lausanne, Switzerland",
+      "highlights": [
+        "Feedback on student groups' design proposals, oral defences and final reports"
+      ]
+    },
+    {
+      "position": "Practicals in Zoology",
+      "name": "University of Lausanne",
+      "role": "Teaching assistant (1st year Bachelor)",
+      "startDate": "2024-03",
+      "endDate": "2026-06",
+      "location": "Lausanne, Switzerland",
+      "highlights": [
+        "Lab practicals on worms, insects, <i>Drosophila</i>, crustaceans and fish"
+      ]
+    },
+    {
+      "position": "Practicals in Mycology",
+      "name": "University of Lausanne",
+      "role": "Teaching assistant (1st year Bachelor)",
+      "startDate": "2024-03",
+      "endDate": "2026-06",
+      "location": "Lausanne, Switzerland",
+      "highlights": [
+        "Spring 2024 and spring 2026"
+      ]
+    },
+    {
+      "position": "Master theses evaluation",
+      "name": "University of Lausanne, Master in Behaviour, Evolution and Conservation",
+      "role": "Expert",
+      "startDate": "2024-01",
+      "location": "Lausanne, Switzerland",
+      "highlights": [
+        "Evaluation of first-step reports and master theses"
+      ]
+    },
+    {
+      "position": "Master student supervision",
+      "name": "University of Lausanne",
+      "role": "Postdoctoral researcher",
+      "startDate": "2024-01",
+      "location": "Lausanne, Switzerland",
+      "highlights": [
+        "2nd year Master: Manon Léonetti",
+        "1st year Master: Tayan Garcia, Vincent Frasnetti, Alexia Sperandio"
+      ]
+    },
+    {
+      "position": "Méthodologie de la recherche",
+      "name": "Sorbonne University",
+      "role": "Teacher, with Gilles Morinière",
+      "startDate": "2020",
+      "endDate": "2023",
+      "location": "Paris, France",
+      "highlights": [
+        "Gamification, pensée visuelle, apprentissage collaboratif et pédagogies actives"
+      ]
+    },
+    {
+      "position": "Master student supervision",
+      "name": "Sorbonne University",
+      "role": "PhD student",
+      "startDate": "2020",
+      "endDate": "2023",
+      "location": "Paris, France",
+      "highlights": [
+        "1st year Master: Inès Préval, Marie-Amélie Pussacq-Caillet, Émilie Pen"
+      ]
+    }
+  ],
   "volunteer": [
     {
       "organization": "Biopôle Postgraduate Consulting Group",
@@ -78,18 +168,28 @@
       "endDate": "2025-09-01"
     }
   ],
-
   "skills": [
     {
       "name": "Programming",
-      "keywords": ["R", "Python", "Matlab", "LaTeX", "Julia (basics)"]
+      "keywords": [
+        "R",
+        "Python",
+        "Matlab",
+        "LaTeX",
+        "Julia (basics)"
+      ]
     },
     {
       "name": "Biology",
-      "keywords": ["Animal physiology", "Anatomy", "Ecological stoichiometry", "Experimental ecology", "Evolutionary biology"]
+      "keywords": [
+        "Animal physiology",
+        "Anatomy",
+        "Ecological stoichiometry",
+        "Experimental ecology",
+        "Evolutionary biology"
+      ]
     }
   ],
-
   "languages": [
     {
       "language": "French",
